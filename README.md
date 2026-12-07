@@ -2,6 +2,10 @@
 
 # Laravel Go GDPR Consent
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-consent?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gdpr-consent/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-consent/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gdpr-consent/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-gdpr-consent?style=flat-square)](LICENSE.md)
+
 GDPR consent (Art. 6(1)(a) and Art. 7) for [Laravel for Go](https://go.laravel.com): a `POST gdpr/consent` endpoint for cookie banners that records a user's or a visitor's choice in the append-only ledger of [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy), the GDPR `marketing` purpose, and claiming a visitor's choices when they log in. Purposes are declared on [laravel-go-gdpr](https://github.com/jeffersongoncalves/laravel-go-gdpr).
 
 Go port of [jeffersongoncalves/laravel-gdpr-consent](https://github.com/jeffersongoncalves/laravel-gdpr-consent).
